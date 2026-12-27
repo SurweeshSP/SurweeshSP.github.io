@@ -112,6 +112,20 @@ a:focus-visible {
   user-select: none;
 }
 
+.aforart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+}
+
+.aforart-logo {
+  height: 1.25em;
+  width: auto;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
 /* Sections */
 .page-section {
   margin-top: 40px;

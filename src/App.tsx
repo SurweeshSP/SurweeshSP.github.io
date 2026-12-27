@@ -28,6 +28,22 @@ interface Project {
 
 const SHOW_CV_LINK = false;
 
+function AForArtLink() {
+  return (
+    <a
+      href="https://www.instagram.com/aforart.official/"
+      className="aforart-link"
+    >
+      <img
+        src="/assets/aforart-logo.png"
+        alt="A for ART logo"
+        className="aforart-logo"
+      />
+      <span>A for ART</span>
+    </a>
+  );
+}
+
 const PROFILE_LINKS: ProfileLink[] = [
   { label: "Email", href: "mailto:surweeshsp@gmail.com" },
   { label: "GitHub", href: "https://github.com/SurweeshSP" },
@@ -172,8 +188,7 @@ export default function App() {
               adaptive learning and AI safety.
             </p>
             <p>
-              Outside research, I am the art curator of{" "}
-              <a href="https://www.instagram.com/aforart.official/">A for ART</a>.
+              Outside research, I am the art curator of <AForArtLink />.
             </p>
           </div>
 
@@ -193,7 +208,11 @@ export default function App() {
                   &middot;
                 </span>
               )}
-              <a href={link.href}>{link.label}</a>
+              {link.label === "A for ART" ? (
+                <AForArtLink />
+              ) : (
+                <a href={link.href}>{link.label}</a>
+              )}
             </span>
           ))}
         </nav>
@@ -247,7 +266,11 @@ export default function App() {
                           &middot;
                         </span>
                       )}
-                      <a href={link.href}>{link.label}</a>
+                      {link.label === "A for ART" ? (
+                <AForArtLink />
+              ) : (
+                <a href={link.href}>{link.label}</a>
+              )}
                     </span>
                   ))}
                 </div>
@@ -383,8 +406,7 @@ export default function App() {
         <ul className="simple-list">
           <li>Best Paper Award, ICDDS 2026.</li>
           <li>
-            Art Curator,{" "}
-            <a href="https://www.instagram.com/aforart.official/">A for ART</a>.
+            Art Curator, <AForArtLink />.
           </li>
           <li>Amazon ML Challenge 2025: ranked 2,934 of 82,000 (top 3.6%).</li>
           <li>NeurIPS Learn2Design 2026: 74th place.</li>
