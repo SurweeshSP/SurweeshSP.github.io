@@ -185,9 +185,9 @@ export default function App() {
               University), Chennai (2023–2027, CGPA 8.12/10).
             </p>
             <p>
-              I work on language-model reasoning, evaluation, retrieval and
-              uncertainty-aware generation. I am currently an AI Research Intern
-              at Fluid Intelligence.
+              I work on language-model reasoning, evaluation, retrieval,
+              uncertainty-aware generation, and behavioral science and AI. I am
+              currently an AI Research Intern at Fluid Intelligence.
             </p>
             <p>
               I also run ACI Labs, an independent research initiative on
@@ -384,6 +384,12 @@ export default function App() {
             </strong>{" "}
             JMLR, manuscript 26-4372.
           </li>
+          <li>
+            <strong>
+              AI Models of User Behavior: Balancing Prediction and Stability in
+              Adaptive Interfaces.
+            </strong>
+          </li>
         </ul>
 
         <h3 className="subsection-title">Patent applications (IPR India)</h3>
@@ -432,9 +438,6 @@ export default function App() {
         </ul>
       </section>
 
-      <footer className="page-footer">
-        Template inspired by Jon Barron&apos;s website and Bootstrap.
-      </footer>
     </main>
   );
 }

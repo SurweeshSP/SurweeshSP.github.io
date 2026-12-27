@@ -256,15 +256,6 @@ a:focus-visible {
   margin: 0;
 }
 
-/* Footer */
-.page-footer {
-  margin-top: 40px;
-  padding-top: 12px;
-  text-align: right;
-  font-size: 13px;
-  color: var(--muted);
-}
-
 /* Responsive */
 @media (max-width: 767.98px) {
   .page-container {
@@ -313,9 +304,5 @@ a:focus-visible {
     max-width: 280px;
     height: auto;
     aspect-ratio: 4 / 3;
-  }
-
-  .page-footer {
-    text-align: left;
   }
 }
