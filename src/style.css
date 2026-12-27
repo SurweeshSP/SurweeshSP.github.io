@@ -84,7 +84,7 @@ a:focus-visible {
 .profile-photo {
   width: 200px;
   height: 200px;
-  border-radius: 50%;
+  border-radius: 0;
   object-fit: cover;
   object-position: center 22%;
   display: block;
