@@ -317,8 +317,8 @@ export default function App() {
         </nav>
       </header>
 
-      <section id="news" className="page-section" aria-labelledby="news-heading">
-        <h2 id="news-heading">News</h2>
+      <section id="recents" className="page-section" aria-labelledby="recents-heading">
+        <h2 id="recents-heading">Recents</h2>
         <ul className="news-list">
           {NEWS_ITEMS.map((item, idx) => (
             <li key={idx} className="news-item">
