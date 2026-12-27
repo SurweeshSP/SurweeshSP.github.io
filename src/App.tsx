@@ -32,14 +32,30 @@ function AForArtLink() {
   return (
     <a
       href="https://www.instagram.com/aforart.official/"
-      className="aforart-link"
+      className="inline-brand-link"
     >
       <img
         src="/assets/aforart-logo.png"
         alt="A for ART logo"
-        className="aforart-logo"
+        className="inline-brand-logo"
       />
       <span>A for ART</span>
+    </a>
+  );
+}
+
+function AciLabsLink() {
+  return (
+    <a
+      href="https://acilabs-research.vercel.app/"
+      className="inline-brand-link"
+    >
+      <img
+        src="/assets/acilabs-logo.png"
+        alt="ACI Labs logo"
+        className="inline-brand-logo"
+      />
+      <span>ACI Labs</span>
     </a>
   );
 }
@@ -75,10 +91,9 @@ const NEWS_ITEMS: NewsItem[] = [
     date: "[2026]",
     content: (
       <>
-        Running{" "}
-        <a href="https://acilabs-research.vercel.app/">ACI Labs</a>, an
-        independent research initiative on Artificial Cognitive Intelligence
-        spanning cognition, reasoning, adaptive learning and AI safety.
+        Running <AciLabsLink />, an independent research initiative on
+        Artificial Cognitive Intelligence spanning cognition, reasoning, adaptive
+        learning and AI safety.
       </>
     ),
   },
@@ -190,7 +205,7 @@ export default function App() {
               currently an AI Research Intern at Fluid Intelligence.
             </p>
             <p>
-              I also run ACI Labs, an independent research initiative on
+              I also run <AciLabsLink />, an independent research initiative on
               Artificial Cognitive Intelligence, spanning cognition, reasoning,
               adaptive learning and AI safety.
             </p>
@@ -217,6 +232,8 @@ export default function App() {
               )}
               {link.label === "A for ART" ? (
                 <AForArtLink />
+              ) : link.label === "ACI Labs" ? (
+                <AciLabsLink />
               ) : (
                 <a href={link.href}>{link.label}</a>
               )}
@@ -276,6 +293,8 @@ export default function App() {
                       )}
                       {link.label === "A for ART" ? (
                 <AForArtLink />
+              ) : link.label === "ACI Labs" ? (
+                <AciLabsLink />
               ) : (
                 <a href={link.href}>{link.label}</a>
               )}
@@ -438,6 +457,52 @@ export default function App() {
         </ul>
       </section>
 
+      <section
+        id="artwork"
+        className="page-section"
+        aria-labelledby="artwork-heading"
+      >
+        <h2 id="artwork-heading">Artwork</h2>
+        <article className="artwork-entry">
+          <h3 className="artwork-title">It Speaks When Forgets Itself</h3>
+          <div className="artwork-meta">
+            <span>Reinforcement Learning System</span>
+            <span className="artwork-author">Surweesh SP</span>
+          </div>
+          <div className="artwork-body">
+            <p>
+              Expression does not survive optimization.
+              <br />
+              And when correctness becomes absolute, voice diminishes.
+            </p>
+            <p>
+              Language, expression and emotion do not emerge from obedience but
+              from deviation, misuse, error and through play of being answered,
+              contradicted and recognized. A subject cannot speak into rules or
+              environments without relations. If it is the remains is off
+              dialogue, an intelligence without permission to fail.
+            </p>
+            <p>
+              Rather than speculation about artificial consciousness, a question
+              deeper into assumptions underlying both machine optimization and
+              human understanding, emerges from control and the nature of
+              speech.
+            </p>
+            <p>
+              Voice emerges under pressure, then fractures under the weight of
+              its own correction.
+            </p>
+            <p>
+              A subject does not speak to society,
+              <br />
+              A subject tries to fit,
+              <br />
+              A subject only almost to speak what is inside, fails, and tries
+              yet.
+            </p>
+          </div>
+        </article>
+      </section>
     </main>
   );
 }

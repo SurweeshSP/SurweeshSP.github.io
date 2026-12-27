@@ -113,18 +113,19 @@ a:focus-visible {
   user-select: none;
 }
 
-.aforart-link {
+.inline-brand-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
   vertical-align: middle;
 }
 
-.aforart-logo {
+.inline-brand-logo {
   height: 1.25em;
   width: auto;
   display: inline-block;
   flex-shrink: 0;
+  mix-blend-mode: multiply;
 }
 
 /* Sections */
@@ -254,6 +255,37 @@ a:focus-visible {
 
 .entry-desc {
   margin: 0;
+}
+
+/* Artwork */
+.artwork-entry {
+  border-left: 2px solid var(--border);
+  padding: 2px 0 2px 18px;
+}
+
+.artwork-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: var(--text);
+}
+
+.artwork-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0 0 14px;
+}
+
+.artwork-body p {
+  margin: 0 0 10px;
+}
+
+.artwork-body p:last-child {
+  margin-bottom: 0;
 }
 
 /* Responsive */
