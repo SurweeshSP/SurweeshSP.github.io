@@ -155,6 +155,15 @@ const PROJECTS: Project[] = [
     thumbSrc: "/assets/metacog.png",
     thumbAlt: "Meta-Cognitive Attention and Temperature Regulation thumbnail",
   },
+  {
+    title:
+      "AI Models of User Behavior: Balancing Prediction and Stability in Adaptive Interfaces",
+    venue: "Behavioral science and AI",
+    description:
+      "A study of how AI models of user behavior balance predictive accuracy and stability in adaptive interfaces.",
+    thumbSrc: "/assets/user-behavior.png",
+    thumbAlt: "AI Models of User Behavior thumbnail",
+  },
 ];
 
 function OptionalImage({
@@ -201,8 +210,9 @@ export default function App() {
             </p>
             <p>
               I work on language-model reasoning, evaluation, retrieval,
-              uncertainty-aware generation, and behavioral science and AI. I am
-              currently an AI Research Intern at Fluid Intelligence.
+              uncertainty-aware generation, and behavioral science study with AI
+              and reinforcement learning. I am currently an AI Research Intern
+              at Fluid Intelligence.
             </p>
             <p>
               I also run <AciLabsLink />, an independent research initiative on
@@ -451,12 +461,6 @@ export default function App() {
               Cross-Species Environmental Distribution Shift.
             </strong>{" "}
             JMLR, manuscript 26-4372.
-          </li>
-          <li>
-            <strong>
-              AI Models of User Behavior: Balancing Prediction and Stability in
-              Adaptive Interfaces.
-            </strong>
           </li>
         </ul>
 
