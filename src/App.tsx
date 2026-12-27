@@ -326,6 +326,55 @@ export default function App() {
             NLP.
           </li>
           <li>
+            <details className="exp-details">
+              <summary className="exp-summary">
+                <strong>Art Curator</strong>, <AForArtLink /> (Jan 2026):
+                curating interdisciplinary work exploring AI, optimization, and
+                human expression.
+              </summary>
+              <article className="artwork-entry exp-artwork">
+                <h3 className="artwork-title">It Speaks When Forgets Itself</h3>
+                <div className="artwork-meta">
+                  <span>Reinforcement Learning System</span>
+                  <span className="artwork-author">Surweesh SP</span>
+                </div>
+                <div className="artwork-body">
+                  <p>
+                    Expression does not survive optimization.
+                    <br />
+                    And when correctness becomes absolute, voice diminishes.
+                  </p>
+                  <p>
+                    Language, expression and emotion do not emerge from
+                    obedience but from deviation, misuse, error and through play
+                    of being answered, contradicted and recognized. A subject
+                    cannot speak into rules or environments without relations.
+                    If it is the remains is off dialogue, an intelligence
+                    without permission to fail.
+                  </p>
+                  <p>
+                    Rather than speculation about artificial consciousness, a
+                    question deeper into assumptions underlying both machine
+                    optimization and human understanding, emerges from control
+                    and the nature of speech.
+                  </p>
+                  <p>
+                    Voice emerges under pressure, then fractures under the
+                    weight of its own correction.
+                  </p>
+                  <p>
+                    A subject does not speak to society,
+                    <br />
+                    A subject tries to fit,
+                    <br />
+                    A subject only almost to speak what is inside, fails, and
+                    tries yet.
+                  </p>
+                </div>
+              </article>
+            </details>
+          </li>
+          <li>
             <strong>Machine Learning Intern</strong>, ApproTech RGD Solutions
             (2025): model training, ETL and feature engineering in TensorFlow
             and PyTorch.
@@ -455,53 +504,6 @@ export default function App() {
           <li>Community member, Cohere Labs (ML Mathematics and ML Systems).</li>
           <li>Snowflake Associate Certification.</li>
         </ul>
-      </section>
-
-      <section
-        id="artwork"
-        className="page-section"
-        aria-labelledby="artwork-heading"
-      >
-        <h2 id="artwork-heading">Artwork</h2>
-        <article className="artwork-entry">
-          <h3 className="artwork-title">It Speaks When Forgets Itself</h3>
-          <div className="artwork-meta">
-            <span>Reinforcement Learning System</span>
-            <span className="artwork-author">Surweesh SP</span>
-          </div>
-          <div className="artwork-body">
-            <p>
-              Expression does not survive optimization.
-              <br />
-              And when correctness becomes absolute, voice diminishes.
-            </p>
-            <p>
-              Language, expression and emotion do not emerge from obedience but
-              from deviation, misuse, error and through play of being answered,
-              contradicted and recognized. A subject cannot speak into rules or
-              environments without relations. If it is the remains is off
-              dialogue, an intelligence without permission to fail.
-            </p>
-            <p>
-              Rather than speculation about artificial consciousness, a question
-              deeper into assumptions underlying both machine optimization and
-              human understanding, emerges from control and the nature of
-              speech.
-            </p>
-            <p>
-              Voice emerges under pressure, then fractures under the weight of
-              its own correction.
-            </p>
-            <p>
-              A subject does not speak to society,
-              <br />
-              A subject tries to fit,
-              <br />
-              A subject only almost to speak what is inside, fails, and tries
-              yet.
-            </p>
-          </div>
-        </article>
       </section>
     </main>
   );
