@@ -166,6 +166,75 @@ const PROJECTS: Project[] = [
   },
 ];
 
+const PROFILE_SLIDES = [
+  {
+    src: "/assets/profile.jpg",
+    alt: "Portrait of Surweesh SP",
+    isLogo: false,
+  },
+  {
+    src: "/assets/acilabs-logo.png",
+    alt: "ACI Labs logo",
+    isLogo: true,
+  },
+  {
+    src: "/assets/aforart-logo.png",
+    alt: "A for ART logo",
+    isLogo: true,
+  },
+] as const;
+
+function RotatingProfilePhoto() {
+  const [index, setIndex] = useState(0);
+  const [phase, setPhase] = useState<"idle" | "out" | "in">("idle");
+
+  const handleCycle = () => {
+    if (phase !== "idle") return;
+    setPhase("out");
+    window.setTimeout(() => {
+      setIndex((prev) => (prev + 1) % PROFILE_SLIDES.length);
+      setPhase("in");
+      window.requestAnimationFrame(() => {
+        window.requestAnimationFrame(() => {
+          setPhase("idle");
+        });
+      });
+    }, 200);
+  };
+
+  const current = PROFILE_SLIDES[index];
+  const nextLabel =
+    index === 0
+      ? "ACI Labs logo"
+      : index === 1
+        ? "A for ART logo"
+        : "profile photo";
+
+  return (
+    <div className="intro-photo-wrap">
+      <button
+        type="button"
+        className="profile-photo-btn"
+        onClick={handleCycle}
+        aria-label={`${current.alt}. Click to switch to ${nextLabel}.`}
+        title={`Click to view ${nextLabel}`}
+      >
+        <img
+          src={current.src}
+          alt={current.alt}
+          className={`profile-photo${current.isLogo ? " profile-photo-logo" : ""}${
+            phase === "out"
+              ? " flip-out-left"
+              : phase === "in"
+                ? " flip-in-start"
+                : ""
+          }`}
+        />
+      </button>
+    </div>
+  );
+}
+
 function OptionalImage({
   src,
   alt,
@@ -224,12 +293,7 @@ export default function App() {
             </p>
           </div>
 
-          <OptionalImage
-            src="/assets/profile.jpg"
-            alt="Portrait of Surweesh SP"
-            className="profile-photo"
-            wrapperClassName="intro-photo-wrap"
-          />
+          <RotatingProfilePhoto />
         </div>
 
         <nav className="link-row" aria-label="Profile links">

@@ -81,6 +81,21 @@ a:focus-visible {
   justify-content: center;
 }
 
+.profile-photo-btn {
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+  perspective: 700px;
+}
+
+.profile-photo-btn:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 .profile-photo {
   width: 200px;
   height: 200px;
@@ -89,6 +104,24 @@ a:focus-visible {
   object-position: center center;
   display: block;
   border: 1px solid var(--border);
+  background-color: #ffffff;
+  transform: rotateY(0deg);
+  transition: transform 0.2s ease-in-out;
+  backface-visibility: hidden;
+}
+
+.profile-photo-logo {
+  object-fit: contain;
+  padding: 20px;
+}
+
+.profile-photo.flip-out-left {
+  transform: rotateY(-90deg);
+}
+
+.profile-photo.flip-in-start {
+  transform: rotateY(90deg);
+  transition: none;
 }
 
 /* Link row */
