@@ -273,15 +273,16 @@ export default function App() {
         <div className="intro-row">
           <div className="intro-bio">
             <p>
-              I am a final-year B.Tech student in Artificial Intelligence and
-              Machine Learning at Rajalakshmi Engineering College (Anna
-              University), Chennai (2023–2027, CGPA 8.12/10).
+              I am an AI Engineer and Researcher, and a final-year B.Tech
+              student in Artificial Intelligence and Machine Learning at
+              Rajalakshmi Engineering College (Anna University), Chennai
+              (2023–2027, CGPA 8.12/10).
             </p>
             <p>
               I work on language-model reasoning, evaluation, retrieval,
-              uncertainty-aware generation, and behavioral science study with AI
-              and reinforcement learning. I am currently an AI Research Intern
-              at Fluid Intelligence.
+              uncertainty-aware generation, ontology, and behavioral science
+              study with AI and reinforcement learning. I am currently an AI
+              Research Intern at Fluid Intelligence.
             </p>
             <p>
               I also run <AciLabsLink />, an independent research initiative on
