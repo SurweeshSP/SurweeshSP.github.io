@@ -62,7 +62,8 @@ const NEWS_ITEMS: NewsItem[] = [
     date: "[2026]",
     content: (
       <>
-        COG-Bench, a chain-of-thought reproduction study, is on{" "}
+        Released <strong>COG-Bench</strong>, a chain-of-thought reproduction
+        study, on{" "}
         <a href="https://huggingface.co/spaces/SurweeshSP/cog-bench">
           Hugging Face
         </a>
@@ -72,25 +73,31 @@ const NEWS_ITEMS: NewsItem[] = [
   },
   {
     date: "[2026]",
-    content:
-      "Paper on meta-cognitive attention and temperature regulation accepted at IEEE PuneCon 2026.",
+    content: (
+      <>
+        Running{" "}
+        <a href="https://acilabs-research.vercel.app/">ACI Labs</a>, an
+        independent research initiative on Artificial Cognitive Intelligence
+        spanning cognition, reasoning, adaptive learning and AI safety.
+      </>
+    ),
   },
   {
     date: "[2026]",
-    content: "Received a Best Paper Award at ICDDS 2026.",
+    content: "Awarded Best Paper at ICDDS 2026.",
   },
   {
     date: "[2026]",
     content: (
       <>
-        MathTok released on{" "}
+        Released <strong>MathTok</strong> on{" "}
         <a href="https://huggingface.co/SurweeshSP/mathtok">Hugging Face</a>.
       </>
     ),
   },
   {
     date: "[2026]",
-    content: "Started as AI Research Intern at Fluid Intelligence.",
+    content: "Joined Fluid Intelligence as an AI Research Intern.",
   },
 ];
 
@@ -220,10 +227,11 @@ export default function App() {
 
       <section id="news" className="page-section" aria-labelledby="news-heading">
         <h2 id="news-heading">News</h2>
-        <ul className="simple-list">
+        <ul className="news-list">
           {NEWS_ITEMS.map((item, idx) => (
-            <li key={idx}>
-              <span className="news-date">{item.date}</span> {item.content}
+            <li key={idx} className="news-item">
+              <span className="news-date">{item.date}</span>
+              <span className="news-text">{item.content}</span>
             </li>
           ))}
         </ul>
