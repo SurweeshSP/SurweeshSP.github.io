@@ -148,21 +148,23 @@ const PROJECTS: Project[] = [
     thumbAlt: "MathTok hybrid AST-based mathematical tokenization thumbnail",
   },
   {
+    title:
+      "AI Models of User Behavior: Balancing Prediction and Stability in Adaptive Interfaces",
+    titleHref: "https://github.com/SurweeshSP/BUI",
+    venue: "Behavioral science and AI",
+    links: [{ label: "code", href: "https://github.com/SurweeshSP/BUI" }],
+    description:
+      "A study of how AI models of user behavior balance predictive accuracy and stability in adaptive interfaces.",
+    thumbSrc: "/assets/user-behavior.png",
+    thumbAlt: "AI Models of User Behavior thumbnail",
+  },
+  {
     title: "Meta-Cognitive Attention and Temperature Regulation",
     venue: "Ongoing work",
     description:
       "An inference-time controller that estimates uncertainty during generation and adjusts decoding temperature. Work is ongoing.",
     thumbSrc: "/assets/metacog.png",
     thumbAlt: "Meta-Cognitive Attention and Temperature Regulation thumbnail",
-  },
-  {
-    title:
-      "AI Models of User Behavior: Balancing Prediction and Stability in Adaptive Interfaces",
-    venue: "Behavioral science and AI",
-    description:
-      "A study of how AI models of user behavior balance predictive accuracy and stability in adaptive interfaces.",
-    thumbSrc: "/assets/user-behavior.png",
-    thumbAlt: "AI Models of User Behavior thumbnail",
   },
 ];
 
